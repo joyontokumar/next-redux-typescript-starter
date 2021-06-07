@@ -6,8 +6,8 @@
   "license": "MIT",
   "scripts": {
     "clean": "rimraf .next",
-    "dev": "next",
-    "build": "tsc -p . && next build",
+    "dev": "node init && next",
+    "build": "node init && tsc -p . && next build",
     "performance": "autocannon -c 100 http://localhost:3000",
     "deploy": "now --prod -t $NOW_TOKEN",
     "test": "jest --coverage"
