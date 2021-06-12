@@ -6,8 +6,8 @@
   "license": "MIT",
   "scripts": {
     "clean": "rimraf .next",
-    "dev": "next",
-    "build": "tsc -p . && next build",
+    "dev": "node init && next",
+    "build": "node init && tsc -p . && next build",
     "performance": "autocannon -c 100 http://localhost:3000",
     "deploy": "now --prod -t $NOW_TOKEN",
     "test": "jest --coverage"
@@ -31,7 +31,7 @@
     "@types/next": "8.0.7",
     "@types/next-redux-wrapper": "2.0.2",
     "@types/react": "16.9.34",
-    "@types/react-dom": "16.9.7",
+    "@types/react-dom": "17.0.7",
     "@types/react-redux": "7.1.8",
     "@types/redux": "3.6.0",
     "@types/storybook__react": "4.0.2",
